@@ -200,12 +200,8 @@ export default function ValidatorForm({
 
         {/* Deploy reminder banner */}
         <div className="mb-7 flex gap-3 bg-[#1a1400] border border-[#3a2e00] rounded px-4 py-3">
-          <span className="text-yellow-500 text-[0.9rem] mt-0.5">⚠</span>
           <p className="font-mono text-[0.7rem] text-[#a89060] leading-relaxed">
-            Your API must be{" "}
-            <strong className="text-yellow-400">deployed to Vercel</strong>{" "}
-            before this works. One Eleven&apos;s server cannot reach localhost —
-            paste your live URL below.
+            Hummm...
           </p>
         </div>
 
